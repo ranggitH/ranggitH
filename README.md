@@ -1,3 +1,23 @@
+# Rangga Andika Fadilah
+
+**Information Systems Student**
+
+I am an Information Systems student interested in web development and information technology. I am currently developing my skills in building web applications, managing databases, and understanding how technology can support business processes.
+
+## Technical Skills
+
+- **Programming:** PHP, JavaScript, HTML, CSS
+- **Database:** MySQL
+- **Tools:** Git, GitHub, Visual Studio Code, XAMPP
+- **Framework:** Bootstrap
+
+## Areas of Interest
+
+- Web Application Development
+- Database Management
+- Information Systems
+- Software Engineering
+
 ## Projects
 
 ### Kopi Rangga — Aplikasi Kasir Berbasis Web
